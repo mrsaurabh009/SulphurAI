@@ -1,0 +1,46 @@
+[package]
+name = "sulphur-ai"
+version = "0.1.0"
+description = "An open-source, AI-powered terminal assistant"
+authors = ["Saurabh Kumar <saurabh@samratindustries.com>"]
+license = "MIT"
+repository = "https://github.com/mrsaurabh009/SulphurAI"
+default-run = "sulphur-ai"
+edition = "2021"
+rust-version = "1.70"
+
+[build-dependencies]
+tauri-build = { version = "1.0", features = [] }
+
+[dependencies]
+tauri = { version = "1.0", features = ["api-all"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+reqwest = { version = "0.11", features = ["json"] }
+clap = { version = "4.0", features = ["derive"] }
+anyhow = "1.0"
+thiserror = "1.0"
+uuid = { version = "1.0", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+keyring = "2.0"
+directories = "5.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+portable-pty = "0.8"
+toml = "0.8"
+regex = "1.0"
+
+[features]
+# By default, Tauri runs in production mode when `tauri build` is ran
+# when `tauri dev` is ran, Tauri runs in development mode
+# this feature flag will modify Tauri behavior 
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[[bin]]
+name = "sulphur-ai"
+path = "src/main.rs"
+
+[workspace]
+members = ["src/core", "src/plugins"]

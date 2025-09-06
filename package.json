@@ -1,0 +1,53 @@
+{
+  "name": "sulphur-ai",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "An open-source, AI-powered terminal assistant",
+  "author": "Saurabh Kumar <saurabh@samratindustries.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mrsaurabh009/SulphurAI.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "format": "prettier --write .",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "lint:fix": "eslint . --ext .js,.jsx,.ts,.tsx --fix"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^1.5.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^1.5.0",
+    "vite": "^5.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": [
+    "terminal",
+    "ai",
+    "assistant",
+    "cli",
+    "shell",
+    "command-line",
+    "automation",
+    "productivity",
+    "rust",
+    "tauri"
+  ],
+  "homepage": "https://github.com/mrsaurabh009/SulphurAI#readme",
+  "bugs": {
+    "url": "https://github.com/mrsaurabh009/SulphurAI/issues"
+  }
+}
